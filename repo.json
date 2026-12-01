@@ -1,0 +1,36 @@
+{
+  "repo": "Lenovo-MIIX-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo MIIX",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo MIIX (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "miix"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/MIIX/Miix 520-12IKB",
+      "slug": "lenovo-miix-520-12ikb-efi",
+      "title_en": "Lenovo Miix 520-12IKB",
+      "folder": "Lenovo-Miix-520-12IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/MIIX/Miix 720-12IKB",
+      "slug": "lenovo-miix-720-12ikb-efi",
+      "title_en": "Lenovo Miix 720-12IKB",
+      "folder": "Lenovo-Miix-720-12IKB",
+      "version": "1.0.8"
+    }
+  ]
+}
