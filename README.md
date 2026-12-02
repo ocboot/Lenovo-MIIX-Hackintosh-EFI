@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Lenovo Miix 520-12IKB** — [EFI Download](https://github.com/ocboot/Lenovo-MIIX-Hackintosh-EFI/releases/download/latest/Lenovo-Miix-520-12IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-miix-520-12ikb-efi/)
-- **Lenovo Miix 720-12IKB** — [EFI Download](https://github.com/ocboot/Lenovo-MIIX-Hackintosh-EFI/releases/download/latest/Lenovo-Miix-720-12IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-miix-720-12ikb-efi/)
+- **Lenovo Miix 520-12IKB** — [EFI Download](https://github.com/ocboot/Lenovo-MIIX-Hackintosh-EFI/releases/download/latest/Lenovo-Miix-520-12IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-miix-520-12ikb-hackintosh-efi/)
+- **Lenovo Miix 720-12IKB** — [EFI Download](https://github.com/ocboot/Lenovo-MIIX-Hackintosh-EFI/releases/download/latest/Lenovo-Miix-720-12IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-miix-720-12ikb-hackintosh-efi/)
 
 ## Installation Guide
 
